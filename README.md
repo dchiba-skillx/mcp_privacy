@@ -29,8 +29,8 @@ Claude Codeがファイル・Google Workspace等を読み取る際に、個人�
 
 ```bash
 # 1. リポジトリをclone（任意の場所でOK）
-git clone https://github.com/shift-ai-inc/aibuddy-chiba.git
-cd aibuddy-chiba/tool/mcp_privacy
+git clone https://github.com/dchiba-skillx/mcp_privacy.git
+cd mcp_privacy
 
 # 2. Python仮想環境とインストール（Python 3.11以上が必要・推奨3.12）
 python3.12 -m venv .venv-312
@@ -47,15 +47,15 @@ cp .env.example .env
 ## Claude Codeへの登録
 
 `~/.claude.json` の `mcpServers` セクションに以下を追加します。
-**`/絶対/パス/to/aibuddy-chiba/tool/mcp_privacy` の部分は、cloneした実際のパスに書き換えてください**（`pwd` で確認できます）。
+**`/絶対/パス/to/mcp_privacy` の部分は、cloneした実際のパスに書き換えてください**（`pwd` で確認できます）。
 
 ```json
 {
   "mcpServers": {
     "privacy-guard-mcp": {
-      "command": "/絶対/パス/to/aibuddy-chiba/tool/mcp_privacy/.venv-312/bin/python",
+      "command": "/絶対/パス/to/mcp_privacy/.venv-312/bin/python",
       "args": ["-m", "privacy_guard_mcp.server"],
-      "cwd": "/絶対/パス/to/aibuddy-chiba/tool/mcp_privacy"
+      "cwd": "/絶対/パス/to/mcp_privacy"
     }
   }
 }

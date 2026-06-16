@@ -17,7 +17,7 @@ Claude Code が前提確認 → clone → 仮想環境作成 → 依存インス
 ### コピペ用プロンプト
 
 ````text
-shift-ai-inc/aibuddy-chiba リポジトリの tool/mcp_privacy をローカルにセットアップして、
+dchiba-skillx/mcp_privacy をローカルにセットアップして、
 Claude Code のMCPサーバーとして登録してください。以下の手順で安全に進めてください。
 
 ## 前提確認
@@ -27,8 +27,8 @@ Claude Code のMCPサーバーとして登録してください。以下の手�
 
 ## セットアップ
 2. 任意のディレクトリ（例: ~/dev/）に移動して clone
-   - `git clone https://github.com/shift-ai-inc/aibuddy-chiba.git`
-3. `aibuddy-chiba/tool/mcp_privacy` に移動
+   - `git clone https://github.com/dchiba-skillx/mcp_privacy.git`
+3. `mcp_privacy` に移動
 4. `python3.12 -m venv .venv-312` で仮想環境作成
 5. `source .venv-312/bin/activate` してから `pip install -e ".[dev]"`
 6. `pytest` を実行し、97テスト全件 passed を確認
@@ -69,8 +69,8 @@ Claude Code のMCPサーバーとして登録してください。以下の手�
 ### 1. リポジトリをclone
 
 ```bash
-git clone https://github.com/shift-ai-inc/aibuddy-chiba.git
-cd aibuddy-chiba/tool/mcp_privacy
+git clone https://github.com/dchiba-skillx/mcp_privacy.git
+cd mcp_privacy
 ```
 
 ### 2. Python仮想環境とインストール
